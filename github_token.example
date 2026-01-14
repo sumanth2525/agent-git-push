@@ -1,0 +1,10 @@
+# GitHub Personal Access Token Example
+# 
+# Instructions:
+# 1. Copy this file and rename it to: .github_token
+# 2. Get your token from: https://github.com/settings/tokens
+# 3. Paste your token below (remove all comments)
+# 4. The token file is already in .gitignore for security
+#
+# Your token should look like: ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
